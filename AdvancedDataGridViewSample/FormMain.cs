@@ -1,10 +1,10 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
-using System.Drawing;
+using Majorsilence.Forms.Drawing;
 using System.IO;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 using Zuby.ADGV;
 
 namespace AdvancedDataGridViewSample

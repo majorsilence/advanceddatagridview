@@ -1,6 +1,6 @@
-﻿using System;
+using System;
 using System.Configuration;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 
 namespace AdvancedDataGridViewSample
 {
@@ -12,20 +12,16 @@ namespace AdvancedDataGridViewSample
         static readonly bool HighDPIEnabled = true;
 
         /// <summary>
-        /// Load for high DPI
-        /// </summary>
-        /// <returns></returns>
-        [System.Runtime.InteropServices.DllImport("user32.dll")]
-        private static extern bool SetProcessDPIAware();
-
-        /// <summary>
         /// The main entry point for the application.
         /// </summary>
         [STAThread]
         static void Main()
         {
-            if (HighDPIEnabled && Environment.OSVersion.Version.Major >= 6)
-                SetProcessDPIAware();
+            // Was a user32!SetProcessDPIAware P/Invoke guarded by an OSVersion check. That check reads
+            // as "Vista or later" but Environment.OSVersion reports the Darwin/Linux kernel version off
+            // Windows, so it passed and the DllImport threw. SetHighDpiMode is the managed equivalent.
+            if (HighDPIEnabled)
+                Application.SetHighDpiMode(HighDpiMode.SystemAware);
 
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);

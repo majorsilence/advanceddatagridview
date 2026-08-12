@@ -1,4 +1,4 @@
-﻿
+
 namespace Zuby.ADGV
 {
     partial class FormCustomFilter
@@ -30,18 +30,18 @@ namespace Zuby.ADGV
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            this.button_ok = new System.Windows.Forms.Button();
-            this.button_cancel = new System.Windows.Forms.Button();
-            this.label_columnName = new System.Windows.Forms.Label();
-            this.comboBox_filterType = new System.Windows.Forms.ComboBox();
-            this.label_and = new System.Windows.Forms.Label();
-            this.errorProvider = new System.Windows.Forms.ErrorProvider(this.components);
+            this.button_ok = new Majorsilence.Forms.Button();
+            this.button_cancel = new Majorsilence.Forms.Button();
+            this.label_columnName = new Majorsilence.Forms.Label();
+            this.comboBox_filterType = new Majorsilence.Forms.ComboBox();
+            this.label_and = new Majorsilence.Forms.Label();
+            this.errorProvider = new Majorsilence.Forms.ErrorProvider(this.components);
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider)).BeginInit();
             this.SuspendLayout();
             // 
             // button_ok
             // 
-            this.button_ok.DialogResult = System.Windows.Forms.DialogResult.OK;
+            this.button_ok.DialogResult = Majorsilence.Forms.DialogResult.OK;
             this.button_ok.Location = new System.Drawing.Point(40, 139);
             this.button_ok.Name = "button_ok";
             this.button_ok.Size = new System.Drawing.Size(75, 23);
@@ -52,7 +52,7 @@ namespace Zuby.ADGV
             // 
             // button_cancel
             // 
-            this.button_cancel.DialogResult = System.Windows.Forms.DialogResult.Cancel;
+            this.button_cancel.DialogResult = Majorsilence.Forms.DialogResult.Cancel;
             this.button_cancel.Location = new System.Drawing.Point(121, 139);
             this.button_cancel.Name = "button_cancel";
             this.button_cancel.Size = new System.Drawing.Size(75, 23);
@@ -72,7 +72,7 @@ namespace Zuby.ADGV
             // 
             // comboBox_filterType
             // 
-            this.comboBox_filterType.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.comboBox_filterType.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
             this.comboBox_filterType.FormattingEnabled = true;
             this.comboBox_filterType.Location = new System.Drawing.Point(7, 25);
             this.comboBox_filterType.Name = "comboBox_filterType";
@@ -92,13 +92,13 @@ namespace Zuby.ADGV
             // 
             // errorProvider
             // 
-            this.errorProvider.BlinkStyle = System.Windows.Forms.ErrorBlinkStyle.NeverBlink;
+            this.errorProvider.BlinkStyle = Majorsilence.Forms.ErrorBlinkStyle.NeverBlink;
             this.errorProvider.ContainerControl = this;
             // 
             // FormCustomFilter
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
             this.CancelButton = this.button_cancel;
             this.ClientSize = new System.Drawing.Size(205, 169);
             this.Controls.Add(this.label_and);
@@ -106,13 +106,13 @@ namespace Zuby.ADGV
             this.Controls.Add(this.comboBox_filterType);
             this.Controls.Add(this.button_cancel);
             this.Controls.Add(this.button_ok);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
+            this.FormBorderStyle = Majorsilence.Forms.FormBorderStyle.FixedToolWindow;
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "FormCustomFilter";
             this.ShowIcon = false;
             this.ShowInTaskbar = false;
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            this.StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
             this.Text = "Custom Filter";
             this.TopMost = true;
             this.Load += new System.EventHandler(this.FormCustomFilter_Load);
@@ -124,11 +124,11 @@ namespace Zuby.ADGV
 
         #endregion
 
-        private System.Windows.Forms.Button button_ok;
-        private System.Windows.Forms.Button button_cancel;
-        private System.Windows.Forms.Label label_columnName;
-        private System.Windows.Forms.ComboBox comboBox_filterType;
-        private System.Windows.Forms.Label label_and;
-        private System.Windows.Forms.ErrorProvider errorProvider;
+        private Majorsilence.Forms.Button button_ok;
+        private Majorsilence.Forms.Button button_cancel;
+        private Majorsilence.Forms.Label label_columnName;
+        private Majorsilence.Forms.ComboBox comboBox_filterType;
+        private Majorsilence.Forms.Label label_and;
+        private Majorsilence.Forms.ErrorProvider errorProvider;
     }
 }
