@@ -1,6 +1,6 @@
 using System;
 using System.Configuration;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 
 namespace AdvancedDataGridViewSample
 {
@@ -24,6 +24,7 @@ namespace AdvancedDataGridViewSample
                 Application.SetHighDpiMode(HighDpiMode.SystemAware);
 
             Application.EnableVisualStyles();
+            System.Windows.Forms.Application.SetDefaultFont (new System.Drawing.Font ("Microsoft Sans Serif", 8.25f));
             Application.SetCompatibleTextRenderingDefault(false);
 
             if (!String.IsNullOrEmpty(ConfigurationManager.AppSettings["culture"]))

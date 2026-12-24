@@ -1,4 +1,4 @@
-#region License
+﻿#region License
 // Advanced DataGridView
 //
 // Original work Copyright (c), 2013 Zuby <zuby@me.com> 
@@ -9,8 +9,7 @@
 
 using System;
 using System.Drawing;
-using Majorsilence.Forms.Drawing;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 
 namespace Zuby.ADGV
 {

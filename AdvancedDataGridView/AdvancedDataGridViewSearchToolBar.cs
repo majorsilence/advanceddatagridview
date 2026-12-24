@@ -1,4 +1,4 @@
-#region License
+﻿#region License
 // Advanced DataGridView
 //
 // Copyright (c), 2014 Davide Gironi <davide.gironi@gmail.com>
@@ -10,7 +10,6 @@
 using System;
 using System.Collections.Generic;
 using System.Drawing;
-using SystemColors = Majorsilence.Forms.SystemColors;
 using System.IO;
 using System.Linq;
 #if NETFRAMEWORK
@@ -18,7 +17,7 @@ using System.Web.Script.Serialization;
 #else
 using System.Text.Json;
 #endif
-using Majorsilence.Forms;
+using System.Windows.Forms;
 
 namespace Zuby.ADGV
 {

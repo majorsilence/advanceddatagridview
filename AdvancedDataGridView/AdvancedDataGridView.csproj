@@ -48,11 +48,14 @@
     </None>
   </ItemGroup>
   <ItemGroup>
-    <!-- TEMPORARY: local project references while parity gaps are fixed in the sibling
-         Majorsilence.Forms checkout. Restore these once a package ships with them:
-           <PackageReference Include="Majorsilence.Forms" Version="26.0.30" />
-           <PackageReference Include="Majorsilence.Forms.Avalonia" Version="26.0.30" /> -->
-    <ProjectReference Include="../../Majorsilence.Forms/src/Majorsilence.Forms/Majorsilence.Forms.csproj" />
-    <ProjectReference Include="../../Majorsilence.Forms/src/Majorsilence.Forms.Avalonia/Majorsilence.Forms.Avalonia.csproj" />
+    <PackageReference Include="Majorsilence.Forms.WinFormsShims.Compat" Version="26.12.1" />
+    <PackageReference Include="Majorsilence.Forms.WinFormsShims.Compat.Avalonia" Version="26.12.1" />
+  </ItemGroup>
+  <PropertyGroup>
+    <!-- WinFormsShimResources.cs redeclares framework types on purpose. -->
+    <NoWarn>$(NoWarn);CS0436</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\WinFormsShimResources.cs" Link="WinFormsShimResources.cs" />
   </ItemGroup>
 </Project>

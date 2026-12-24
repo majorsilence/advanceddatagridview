@@ -1,4 +1,4 @@
-#region License
+﻿#region License
 // Advanced DataGridView
 //
 // Copyright (c), 2014 Davide Gironi <davide.gironi@gmail.com>
@@ -19,7 +19,7 @@ using System.Web.Script.Serialization;
 #else
 using System.Text.Json;
 #endif
-using Majorsilence.Forms;
+using System.Windows.Forms;
 
 namespace Zuby.ADGV
 {

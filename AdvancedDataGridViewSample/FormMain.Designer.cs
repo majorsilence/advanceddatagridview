@@ -1,4 +1,4 @@
-namespace AdvancedDataGridViewSample
+﻿namespace AdvancedDataGridViewSample
 {
     partial class FormMain
     {
@@ -29,34 +29,34 @@ namespace AdvancedDataGridViewSample
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            Majorsilence.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new Majorsilence.Forms.DataGridViewCellStyle();
-            this.panel_top = new Majorsilence.Forms.Panel();
-            this.comboBox_memorytest = new Majorsilence.Forms.ComboBox();
-            this.button_memorytest = new Majorsilence.Forms.Button();
-            this.label_strfilter = new Majorsilence.Forms.Label();
-            this.textBox_strfilter = new Majorsilence.Forms.TextBox();
-            this.button_load = new Majorsilence.Forms.Button();
-            this.textBox_sort = new Majorsilence.Forms.TextBox();
-            this.textBox_filter = new Majorsilence.Forms.TextBox();
-            this.label_sort = new Majorsilence.Forms.Label();
-            this.label_filter = new Majorsilence.Forms.Label();
-            this.panel_search = new Majorsilence.Forms.Panel();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            this.panel_top = new System.Windows.Forms.Panel();
+            this.comboBox_memorytest = new System.Windows.Forms.ComboBox();
+            this.button_memorytest = new System.Windows.Forms.Button();
+            this.label_strfilter = new System.Windows.Forms.Label();
+            this.textBox_strfilter = new System.Windows.Forms.TextBox();
+            this.button_load = new System.Windows.Forms.Button();
+            this.textBox_sort = new System.Windows.Forms.TextBox();
+            this.textBox_filter = new System.Windows.Forms.TextBox();
+            this.label_sort = new System.Windows.Forms.Label();
+            this.label_filter = new System.Windows.Forms.Label();
+            this.panel_search = new System.Windows.Forms.Panel();
             this.advancedDataGridViewSearchToolBar_main = new Zuby.ADGV.AdvancedDataGridViewSearchToolBar();
-            this.button_unloadfilters = new Majorsilence.Forms.Button();
-            this.label_sortsaved = new Majorsilence.Forms.Label();
-            this.label_filtersaved = new Majorsilence.Forms.Label();
-            this.comboBox_sortsaved = new Majorsilence.Forms.ComboBox();
-            this.button_setsavedfilter = new Majorsilence.Forms.Button();
-            this.button_savefilters = new Majorsilence.Forms.Button();
-            this.comboBox_filtersaved = new Majorsilence.Forms.ComboBox();
-            this.label_total = new Majorsilence.Forms.Label();
-            this.textBox_total = new Majorsilence.Forms.TextBox();
-            this.panel_grid = new Majorsilence.Forms.Panel();
+            this.button_unloadfilters = new System.Windows.Forms.Button();
+            this.label_sortsaved = new System.Windows.Forms.Label();
+            this.label_filtersaved = new System.Windows.Forms.Label();
+            this.comboBox_sortsaved = new System.Windows.Forms.ComboBox();
+            this.button_setsavedfilter = new System.Windows.Forms.Button();
+            this.button_savefilters = new System.Windows.Forms.Button();
+            this.comboBox_filtersaved = new System.Windows.Forms.ComboBox();
+            this.label_total = new System.Windows.Forms.Label();
+            this.textBox_total = new System.Windows.Forms.TextBox();
+            this.panel_grid = new System.Windows.Forms.Panel();
             this.advancedDataGridView_main = new Zuby.ADGV.AdvancedDataGridView();
-            this.panel_bottom = new Majorsilence.Forms.Panel();
-            this.bindingSource_main = new Majorsilence.Forms.BindingSource(this.components);
-            this.statusStrip_main = new Majorsilence.Forms.StatusStrip();
-            this.toolStripStatusLabel_memory = new Majorsilence.Forms.ToolStripStatusLabel();
+            this.panel_bottom = new System.Windows.Forms.Panel();
+            this.bindingSource_main = new System.Windows.Forms.BindingSource(this.components);
+            this.statusStrip_main = new System.Windows.Forms.StatusStrip();
+            this.toolStripStatusLabel_memory = new System.Windows.Forms.ToolStripStatusLabel();
             this.panel_top.SuspendLayout();
             this.panel_search.SuspendLayout();
             this.panel_grid.SuspendLayout();
@@ -85,7 +85,7 @@ namespace AdvancedDataGridViewSample
             this.panel_top.Controls.Add(this.button_setsavedfilter);
             this.panel_top.Controls.Add(this.button_savefilters);
             this.panel_top.Controls.Add(this.comboBox_filtersaved);
-            this.panel_top.Dock = Majorsilence.Forms.DockStyle.Top;
+            this.panel_top.Dock = System.Windows.Forms.DockStyle.Top;
             this.panel_top.Location = new System.Drawing.Point(0, 0);
             this.panel_top.Name = "panel_top";
             this.panel_top.Size = new System.Drawing.Size(784, 192);
@@ -93,7 +93,7 @@ namespace AdvancedDataGridViewSample
             // 
             // comboBox_memorytest
             // 
-            this.comboBox_memorytest.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+            this.comboBox_memorytest.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.comboBox_memorytest.FormattingEnabled = true;
             this.comboBox_memorytest.Items.AddRange(new object[] {
             " ",
@@ -106,7 +106,7 @@ namespace AdvancedDataGridViewSample
             // 
             // button_memorytest
             // 
-            this.button_memorytest.Anchor = ((Majorsilence.Forms.AnchorStyles)((Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right)));
+            this.button_memorytest.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.button_memorytest.Location = new System.Drawing.Point(141, 10);
             this.button_memorytest.Name = "button_memorytest";
             this.button_memorytest.Size = new System.Drawing.Size(100, 23);
@@ -148,7 +148,7 @@ namespace AdvancedDataGridViewSample
             this.textBox_sort.Multiline = true;
             this.textBox_sort.Name = "textBox_sort";
             this.textBox_sort.ReadOnly = true;
-            this.textBox_sort.ScrollBars = Majorsilence.Forms.ScrollBars.Both;
+            this.textBox_sort.ScrollBars = System.Windows.Forms.ScrollBars.Both;
             this.textBox_sort.Size = new System.Drawing.Size(180, 80);
             this.textBox_sort.TabIndex = 14;
             // 
@@ -158,7 +158,7 @@ namespace AdvancedDataGridViewSample
             this.textBox_filter.Multiline = true;
             this.textBox_filter.Name = "textBox_filter";
             this.textBox_filter.ReadOnly = true;
-            this.textBox_filter.ScrollBars = Majorsilence.Forms.ScrollBars.Both;
+            this.textBox_filter.ScrollBars = System.Windows.Forms.ScrollBars.Both;
             this.textBox_filter.Size = new System.Drawing.Size(180, 80);
             this.textBox_filter.TabIndex = 13;
             // 
@@ -183,7 +183,7 @@ namespace AdvancedDataGridViewSample
             // panel_search
             // 
             this.panel_search.Controls.Add(this.advancedDataGridViewSearchToolBar_main);
-            this.panel_search.Dock = Majorsilence.Forms.DockStyle.Bottom;
+            this.panel_search.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.panel_search.Location = new System.Drawing.Point(0, 164);
             this.panel_search.Name = "panel_search";
             this.panel_search.Size = new System.Drawing.Size(784, 28);
@@ -192,12 +192,12 @@ namespace AdvancedDataGridViewSample
             // advancedDataGridViewSearchToolBar_main
             // 
             this.advancedDataGridViewSearchToolBar_main.AllowMerge = false;
-            this.advancedDataGridViewSearchToolBar_main.GripStyle = Majorsilence.Forms.ToolStripGripStyle.Hidden;
+            this.advancedDataGridViewSearchToolBar_main.GripStyle = System.Windows.Forms.ToolStripGripStyle.Hidden;
             this.advancedDataGridViewSearchToolBar_main.Location = new System.Drawing.Point(0, 0);
             this.advancedDataGridViewSearchToolBar_main.MaximumSize = new System.Drawing.Size(0, 27);
             this.advancedDataGridViewSearchToolBar_main.MinimumSize = new System.Drawing.Size(0, 27);
             this.advancedDataGridViewSearchToolBar_main.Name = "advancedDataGridViewSearchToolBar_main";
-            this.advancedDataGridViewSearchToolBar_main.RenderMode = Majorsilence.Forms.ToolStripRenderMode.Professional;
+            this.advancedDataGridViewSearchToolBar_main.RenderMode = System.Windows.Forms.ToolStripRenderMode.Professional;
             this.advancedDataGridViewSearchToolBar_main.Size = new System.Drawing.Size(784, 27);
             this.advancedDataGridViewSearchToolBar_main.TabIndex = 0;
             this.advancedDataGridViewSearchToolBar_main.Text = "advancedDataGridViewSearchToolBar_main";
@@ -205,7 +205,7 @@ namespace AdvancedDataGridViewSample
             // 
             // button_unloadfilters
             // 
-            this.button_unloadfilters.Anchor = ((Majorsilence.Forms.AnchorStyles)((Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right)));
+            this.button_unloadfilters.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.button_unloadfilters.Location = new System.Drawing.Point(425, 37);
             this.button_unloadfilters.Name = "button_unloadfilters";
             this.button_unloadfilters.Size = new System.Drawing.Size(150, 23);
@@ -216,7 +216,7 @@ namespace AdvancedDataGridViewSample
             // 
             // label_sortsaved
             // 
-            this.label_sortsaved.Anchor = ((Majorsilence.Forms.AnchorStyles)((Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right)));
+            this.label_sortsaved.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.label_sortsaved.AutoSize = true;
             this.label_sortsaved.Location = new System.Drawing.Point(587, 42);
             this.label_sortsaved.Name = "label_sortsaved";
@@ -226,7 +226,7 @@ namespace AdvancedDataGridViewSample
             // 
             // label_filtersaved
             // 
-            this.label_filtersaved.Anchor = ((Majorsilence.Forms.AnchorStyles)((Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right)));
+            this.label_filtersaved.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.label_filtersaved.AutoSize = true;
             this.label_filtersaved.Location = new System.Drawing.Point(584, 15);
             this.label_filtersaved.Name = "label_filtersaved";
@@ -236,7 +236,7 @@ namespace AdvancedDataGridViewSample
             // 
             // comboBox_sortsaved
             // 
-            this.comboBox_sortsaved.Anchor = ((Majorsilence.Forms.AnchorStyles)((Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right)));
+            this.comboBox_sortsaved.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.comboBox_sortsaved.FormattingEnabled = true;
             this.comboBox_sortsaved.Location = new System.Drawing.Point(651, 39);
             this.comboBox_sortsaved.Name = "comboBox_sortsaved";
@@ -245,7 +245,7 @@ namespace AdvancedDataGridViewSample
             // 
             // button_setsavedfilter
             // 
-            this.button_setsavedfilter.Anchor = ((Majorsilence.Forms.AnchorStyles)((Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right)));
+            this.button_setsavedfilter.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.button_setsavedfilter.Location = new System.Drawing.Point(697, 66);
             this.button_setsavedfilter.Name = "button_setsavedfilter";
             this.button_setsavedfilter.Size = new System.Drawing.Size(75, 23);
@@ -256,7 +256,7 @@ namespace AdvancedDataGridViewSample
             // 
             // button_savefilters
             // 
-            this.button_savefilters.Anchor = ((Majorsilence.Forms.AnchorStyles)((Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right)));
+            this.button_savefilters.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.button_savefilters.Location = new System.Drawing.Point(425, 10);
             this.button_savefilters.Name = "button_savefilters";
             this.button_savefilters.Size = new System.Drawing.Size(150, 23);
@@ -267,7 +267,7 @@ namespace AdvancedDataGridViewSample
             // 
             // comboBox_filtersaved
             // 
-            this.comboBox_filtersaved.Anchor = ((Majorsilence.Forms.AnchorStyles)((Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right)));
+            this.comboBox_filtersaved.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.comboBox_filtersaved.FormattingEnabled = true;
             this.comboBox_filtersaved.Location = new System.Drawing.Point(651, 12);
             this.comboBox_filtersaved.Name = "comboBox_filtersaved";
@@ -295,7 +295,7 @@ namespace AdvancedDataGridViewSample
             // 
             this.panel_grid.Controls.Add(this.advancedDataGridView_main);
             this.panel_grid.Controls.Add(this.panel_bottom);
-            this.panel_grid.Dock = Majorsilence.Forms.DockStyle.Fill;
+            this.panel_grid.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panel_grid.Location = new System.Drawing.Point(0, 192);
             this.panel_grid.Name = "panel_grid";
             this.panel_grid.Size = new System.Drawing.Size(784, 247);
@@ -307,15 +307,15 @@ namespace AdvancedDataGridViewSample
             this.advancedDataGridView_main.AllowUserToDeleteRows = false;
             dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.advancedDataGridView_main.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
-            this.advancedDataGridView_main.AutoSizeColumnsMode = Majorsilence.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.advancedDataGridView_main.ColumnHeadersHeightSizeMode = Majorsilence.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.advancedDataGridView_main.Dock = Majorsilence.Forms.DockStyle.Fill;
+            this.advancedDataGridView_main.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.advancedDataGridView_main.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.advancedDataGridView_main.Dock = System.Windows.Forms.DockStyle.Fill;
             this.advancedDataGridView_main.FilterAndSortEnabled = true;
             this.advancedDataGridView_main.FilterStringChangedInvokeBeforeDatasourceUpdate = true;
             this.advancedDataGridView_main.Location = new System.Drawing.Point(0, 0);
             this.advancedDataGridView_main.Name = "advancedDataGridView_main";
             this.advancedDataGridView_main.ReadOnly = true;
-            this.advancedDataGridView_main.RightToLeft = Majorsilence.Forms.RightToLeft.No;
+            this.advancedDataGridView_main.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.advancedDataGridView_main.RowHeadersVisible = false;
             this.advancedDataGridView_main.Size = new System.Drawing.Size(784, 213);
             this.advancedDataGridView_main.SortStringChangedInvokeBeforeDatasourceUpdate = true;
@@ -327,7 +327,7 @@ namespace AdvancedDataGridViewSample
             // 
             this.panel_bottom.Controls.Add(this.textBox_total);
             this.panel_bottom.Controls.Add(this.label_total);
-            this.panel_bottom.Dock = Majorsilence.Forms.DockStyle.Bottom;
+            this.panel_bottom.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.panel_bottom.Location = new System.Drawing.Point(0, 213);
             this.panel_bottom.Name = "panel_bottom";
             this.panel_bottom.Size = new System.Drawing.Size(784, 34);
@@ -339,7 +339,7 @@ namespace AdvancedDataGridViewSample
             // 
             // statusStrip_main
             // 
-            this.statusStrip_main.Items.AddRange(new Majorsilence.Forms.ToolStripItem[] {
+            this.statusStrip_main.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.toolStripStatusLabel_memory});
             this.statusStrip_main.Location = new System.Drawing.Point(0, 439);
             this.statusStrip_main.Name = "statusStrip_main";
@@ -356,7 +356,7 @@ namespace AdvancedDataGridViewSample
             // FormMain
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(784, 461);
             this.Controls.Add(this.panel_grid);
             this.Controls.Add(this.statusStrip_main);
@@ -383,33 +383,33 @@ namespace AdvancedDataGridViewSample
 
         #endregion
 
-        private Majorsilence.Forms.Panel panel_top;
-        private Majorsilence.Forms.Panel panel_grid;
-        private Majorsilence.Forms.BindingSource bindingSource_main;
-        private Majorsilence.Forms.Button button_savefilters;
-        private Majorsilence.Forms.ComboBox comboBox_filtersaved;
-        private Majorsilence.Forms.Button button_setsavedfilter;
-        private Majorsilence.Forms.Label label_sortsaved;
-        private Majorsilence.Forms.Label label_filtersaved;
-        private Majorsilence.Forms.ComboBox comboBox_sortsaved;
-        private Majorsilence.Forms.Button button_unloadfilters;
+        private System.Windows.Forms.Panel panel_top;
+        private System.Windows.Forms.Panel panel_grid;
+        private System.Windows.Forms.BindingSource bindingSource_main;
+        private System.Windows.Forms.Button button_savefilters;
+        private System.Windows.Forms.ComboBox comboBox_filtersaved;
+        private System.Windows.Forms.Button button_setsavedfilter;
+        private System.Windows.Forms.Label label_sortsaved;
+        private System.Windows.Forms.Label label_filtersaved;
+        private System.Windows.Forms.ComboBox comboBox_sortsaved;
+        private System.Windows.Forms.Button button_unloadfilters;
         private Zuby.ADGV.AdvancedDataGridView advancedDataGridView_main;
-        private Majorsilence.Forms.Panel panel_search;
+        private System.Windows.Forms.Panel panel_search;
         private Zuby.ADGV.AdvancedDataGridViewSearchToolBar advancedDataGridViewSearchToolBar_main;
-        private Majorsilence.Forms.Label label_total;
-        private Majorsilence.Forms.TextBox textBox_total;
-        private Majorsilence.Forms.TextBox textBox_sort;
-        private Majorsilence.Forms.TextBox textBox_filter;
-        private Majorsilence.Forms.Label label_sort;
-        private Majorsilence.Forms.Label label_filter;
-        private Majorsilence.Forms.Button button_load;
-        private Majorsilence.Forms.Label label_strfilter;
-        private Majorsilence.Forms.TextBox textBox_strfilter;
-        private Majorsilence.Forms.Panel panel_bottom;
-        private Majorsilence.Forms.StatusStrip statusStrip_main;
-        private Majorsilence.Forms.ToolStripStatusLabel toolStripStatusLabel_memory;
-        private Majorsilence.Forms.Button button_memorytest;
-        private Majorsilence.Forms.ComboBox comboBox_memorytest;
+        private System.Windows.Forms.Label label_total;
+        private System.Windows.Forms.TextBox textBox_total;
+        private System.Windows.Forms.TextBox textBox_sort;
+        private System.Windows.Forms.TextBox textBox_filter;
+        private System.Windows.Forms.Label label_sort;
+        private System.Windows.Forms.Label label_filter;
+        private System.Windows.Forms.Button button_load;
+        private System.Windows.Forms.Label label_strfilter;
+        private System.Windows.Forms.TextBox textBox_strfilter;
+        private System.Windows.Forms.Panel panel_bottom;
+        private System.Windows.Forms.StatusStrip statusStrip_main;
+        private System.Windows.Forms.ToolStripStatusLabel toolStripStatusLabel_memory;
+        private System.Windows.Forms.Button button_memorytest;
+        private System.Windows.Forms.ComboBox comboBox_memorytest;
     }
 }
 
